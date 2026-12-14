@@ -33,4 +33,4 @@ You won't find this on the Chrome extensions store. We don't roll that way.
 
 1. Open `chrome://extensions`.
 2. Turn on **Developer mode**.
-3. Click **Load unpacked**, then select this `linkedoff/` folder.# linkedoff
+3. Click **Load unpacked**, then select this `linkedoff/` folder.
