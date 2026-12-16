@@ -2,6 +2,8 @@
 
 A small Chrome extension that stops LinkedIn from probing to see the extensions you have installed (fingerprinting).
 
+**>>> [The full list of probed extensions](https://gist.github.com/jar-o/c605e5a513efb238116ab05bf6b559e8)**
+
 ## Background
 
 - [Why is no one talking about LinkedIn exfiling your Chrome extensions?](https://jason-j-lane.medium.com/why-is-no-one-talking-about-linkedin-exfiling-your-chrome-extensions-755ee9f0a69f) (Jason J. Lane, Medium)
